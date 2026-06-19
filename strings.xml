@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RideBot</string>
+    <string name="title_activity_main">RideBot</string>
+    <string name="package_name">com.ridebot.app</string>
+    <string name="custom_url_scheme">com.ridebot.app</string>
+    <string name="accessibility_service_description">RideBot uses Accessibility Service to detect and tap the Accept button on incoming ride requests in the Ola and Rapido driver apps, so rides matching your fare and location filters are accepted automatically. RideBot does not read or transmit any personal data — it only looks for an on-screen \"Accept\" button inside the ride apps you select. You can disable this anytime in Settings → Accessibility.</string>
+</resources>
+

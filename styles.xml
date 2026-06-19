@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:background">#060d1a</item>
+        <item name="colorPrimary">#00C853</item>
+        <item name="colorPrimaryDark">#060d1a</item>
+        <item name="colorAccent">#00C853</item>
+        <item name="android:statusBarColor">#0d1526</item>
+        <item name="android:navigationBarColor">#060d1a</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="AppTheme.Splash" parent="AppTheme">
+        <item name="android:windowBackground">@drawable/splash</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+</resources>

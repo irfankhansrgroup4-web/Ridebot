@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/vector"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Background circle -->
+    <path
+        android:fillColor="#0d1526"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Scooter body (simplified) -->
+    <path
+        android:fillColor="#00C853"
+        android:pathData="M30,70 L40,70 C40,76 35,81 29,81 C23,81 18,76 18,70 C18,64 23,59 29,59 C33,59 37,61 39,65 L60,65 L65,50 L75,50 L72,58 L80,58 C86,58 90,63 90,69 C90,75 85,80 79,80 C73,80 68,75 68,69 L68,67 L45,67 L42,58 L35,58 Z" />
+    <!-- Wheels -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M29,75 C32.3,75 35,72.3 35,69 C35,65.7 32.3,63 29,63 C25.7,63 23,65.7 23,69 C23,72.3 25.7,75 29,75 Z" />
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M79,74 C82.3,74 85,71.3 85,68 C85,64.7 82.3,62 79,62 C75.7,62 73,64.7 73,68 C73,71.3 75.7,74 79,74 Z" />
+</vector>

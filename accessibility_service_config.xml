@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Accessibility Service Configuration — STABILITY NOTES
+
+  - flagRequestFilterKeyEvents is intentionally OMITTED: that flag requires
+    canRequestFilterKeyEvents="true", and RideBot never needs to intercept
+    hardware key events. Declaring the flag without the matching boolean
+    causes Android to silently reject/warn on the service config, which can
+    leave the service in an inconsistent state after an OS update. Keeping
+    the two in sync (both absent) avoids that class of bug entirely.
+
+  - canRequestTouchExplorationMode="false": RideBot never needs touch
+    exploration (that's for screen-reader UIs), keeping it off minimizes
+    the service's footprint and avoids interfering with TalkBack if the
+    user also relies on that for their own accessibility needs.
+
+  - notificationTimeout="50": low value keeps tap latency on real ride
+    popups minimal, while the service's own internal debounce (120ms,
+    see RideBotAccessibilityService.MIN_EVENT_GAP_MS) prevents event
+    storms regardless of how fast the OS delivers events.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowContentChanged|typeViewClicked|typeNotificationStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagDefault|flagReportViewIds|flagRetrieveInteractiveWindows"
+    android:canRetrieveWindowContent="true"
+    android:canPerformGestures="true"
+    android:canRequestFilterKeyEvents="false"
+    android:canRequestTouchExplorationMode="false"
+    android:notificationTimeout="50"
+    android:packageNames="com.olacabs.customer,com.rapido.passenger,com.olacabs.partner,com.rapido.captain"
+    android:description="@string/accessibility_service_description"
+    android:settingsActivity="com.ridebot.app.MainActivity" />
